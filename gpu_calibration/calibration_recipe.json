@@ -1,0 +1,72 @@
+{
+  "K": 3,
+  "W_ma": 1,
+  "beta_internal": [
+    -0.34015820570585115,
+    -0.050537362338658506
+  ],
+  "epsilon": 1e-08,
+  "analysis_seed": 20261119,
+  "original_split_tasks": {
+    "train": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      9,
+      12,
+      13,
+      14,
+      18,
+      19,
+      20,
+      22,
+      23,
+      25,
+      26,
+      27,
+      28
+    ],
+    "validation": [
+      1,
+      8,
+      11,
+      17,
+      21,
+      30
+    ],
+    "test": [
+      3,
+      10,
+      15,
+      16,
+      24,
+      29
+    ]
+  },
+  "fixed_models": {
+    "T": {
+      "width": 4,
+      "penalty": 0.01,
+      "parameters": 45
+    },
+    "dem": {
+      "width": 16,
+      "penalty": 0.01,
+      "parameters": 177
+    },
+    "epsilon": {
+      "width": 16,
+      "penalty": 0.0001,
+      "parameters": 177
+    }
+  },
+  "initialization_seeds": [
+    20261119,
+    20261120
+  ],
+  "fit_scope": "All 600 measured epochs.",
+  "recipe_policy": "Architecture, L2 penalties and phase thresholds selected on seed-disjoint data. Input and target scales and model weights fitted on all observations.",
+  "noise_policy": "All 600 in-sample relative residual triples, fresh joint donor each epoch, action/epoch conditioned, no Gaussian assumption."
+}
